@@ -74,5 +74,6 @@ print(string1.title())  # Capitalizes the first letter of each word
 #string swapcase method
 print(string1.swapcase())  # Swaps case of all characters
 
+print(string1.lstrip())  # Removes leading whitespace
 
 
